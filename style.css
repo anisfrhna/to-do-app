@@ -1,0 +1,176 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap');
+
+* {
+    font-family: 'Quicksand', 'Arial', sans-serif;
+}
+
+body {
+    background: #fce4ec;
+    background-image: radial-gradient(#f8bbd0 2.5px, transparent 2.5px);
+    background-size: 35px 35px;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 700px;
+    margin-top: 60px;
+}
+
+.todo-box {
+    background: white;
+    padding: 35px;
+    border-radius: 35px;
+    box-shadow: 0px 10px 30px rgba(156, 39, 176, 0.1);
+    border: 1px solid #f8bbd0;
+}
+
+h1 {
+    background: linear-gradient(135deg, #e91e63, #9c27b0);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-weight: 700;
+    font-size: 2rem;
+}
+
+#taskCount {
+    font-weight: 600;
+    color: #ad1457;
+    background: #fce4ec;
+    display: inline-block;
+    padding: 6px 18px;
+    border-radius: 50px;
+    font-size: 14px;
+    text-align: center;
+    width: auto;
+    margin: 0 auto;
+}
+
+.input-group {
+    background: white;
+    border-radius: 60px;
+    overflow: hidden;
+    border: 2px solid #f8bbd0;
+    transition: all 0.3s ease;
+}
+
+.input-group:focus-within {
+    border-color: #9c27b0;
+    box-shadow: 0 0 0 3px rgba(156, 39, 176, 0.15);
+}
+
+#taskInput {
+    border: none;
+    padding: 12px 20px;
+    font-size: 15px;
+    background: white;
+}
+
+#taskInput:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #9c27b0, #e91e63);
+    border: none;
+    border-radius: 60px;
+    padding: 10px 28px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: scale(1.02);
+    background: linear-gradient(135deg, #ab47bc, #f06292);
+    box-shadow: 0 5px 15px rgba(156, 39, 176, 0.3);
+}
+
+.todo-task-item {
+    margin-bottom: 12px;
+    border-radius: 60px !important;
+    transition: all 0.3s ease;
+    border: none !important;
+    padding: 8px 20px !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.todo-task-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 5px 15px rgba(156, 39, 176, 0.1);
+}
+
+.task-text {
+    flex: 1;
+    padding: 8px 0;
+    font-weight: 500;
+    font-size: 15px;
+    color: #4a1d6d;
+}
+
+.btn-sm {
+    border-radius: 50px !important;
+    padding: 6px 16px !important;
+    font-weight: 600;
+    font-size: 12px;
+    transition: all 0.2s ease;
+    margin-left: 8px;
+}
+
+.btn-sm:hover {
+    transform: scale(1.05);
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #f06292, #f48fb1);
+    border: none;
+    color: white;
+}
+
+.btn-success:hover {
+    background: linear-gradient(135deg, #ec407a, #f06292);
+    box-shadow: 0 4px 10px rgba(240, 98, 146, 0.3);
+}
+
+.btn-warning {
+    background: linear-gradient(135deg, #ce93d8, #ba68c8);
+    border: none;
+    color: white;
+}
+
+.btn-warning:hover {
+    background: linear-gradient(135deg, #ab47bc, #ce93d8);
+    box-shadow: 0 4px 10px rgba(156, 39, 176, 0.3);
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #ef9a9a, #e57373);
+    border: none;
+    color: white;
+}
+
+.btn-danger:hover {
+    background: linear-gradient(135deg, #ef5350, #e57373);
+    box-shadow: 0 4px 10px rgba(229, 115, 115, 0.3);
+}
+
+.edit-mode {
+    border-radius: 50px !important;
+    border: 2px solid #ce93d8 !important;
+    padding: 8px 15px !important;
+    background: #fdf2f5;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #fce4ec;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #ce93d8;
+    border-radius: 10px;
+}
